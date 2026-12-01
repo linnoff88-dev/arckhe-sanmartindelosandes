@@ -1,21 +1,10 @@
-ï»¿# San MartêÂ­n de los Andes
+[![arckhe-sanmartindelosandes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sanmartindelosandes/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# San Martín de los Andes
 
+Site de conteúdo sobre San Martín de los Andes (Neuquén, Patagônia argentina): história,
+Lago Lácar, Parque Nacional Lanín, Cerro Chapelco, Ruta de los Siete Lagos, quando ir e como chegar.
 
-Site de conteêÂºdo sobre San MartêÂ­n de los Andes (NeuquêÂ©n, PatagêÂ´nia argentina): histêÂ³ria,
-Lago LêÂ¡car, Parque Nacional LanêÂ­n, Cerro Chapelco, Ruta de los Siete Lagos, quando ir e como chegar.
+**No ar:** https://linnoff88-dev.github.io/arckhe-sanmartindelosandes/
 
-**No ar:** https://linnoff88-dev.github.io/arckhe-/
-
-PêÂ¡gina êÂºnica, self-contained (`index.html`), padrêÂ£o ARCKHÉ dark êÂ¢mbar, publicada via GitHub Pages (Actions).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Página única, self-contained (`index.html`), padrão ARCKHÉ AI dark âmbar, publicada via GitHub Pages (Actions).
